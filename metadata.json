@@ -1,0 +1,6 @@
+{
+  "name": "AIT Monograph & Companion Starter Kit",
+  "description": "Interactive structured monograph (2027 Edition), single and two-volume Word (.docx) handbook editions, Companion Access Card FM.1, and chapter-isolated Google Workspace Starter Kits for Administrative Information Technology (Chapters 0–10).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

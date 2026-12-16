@@ -1,9 +1,0 @@
-Region,Currency_Code,Symbol,Locale,Statutory_Framework,Sample_Thresholds
-United States / Global Default,USD,$,en-US,"FERPA, HIPAA Privacy Rule, ADA Title II/III, SOX Section 404","Tier 1 ≤ $5,000 · Tier 2 ≤ $25,000"
-United Kingdom,GBP,£,en-GB,"UK GDPR, Data Protection Act 2018, Equality Act 2010, Procurement Act 2023","Tier 1 ≤ £5,000 · Tier 2 ≤ £25,000"
-European Union,EUR,€,en-IE,"EU GDPR (2016/679), EU AI Act (2024/1689), European Accessibility Act","Tier 1 ≤ €5,000 · Tier 2 ≤ €30,000"
-Nigeria,NGN,₦,en-NG,"NDPA 2023, Public Procurement Act 2007, FOI Act 2011","Tier 1 ≤ ₦1,000,000 · Tier 2 ≤ ₦5,000,000"
-South Africa,ZAR,R,en-ZA,"POPIA Act 4 of 2013, PFMA, PAIA","Tier 1 ≤ R50,000 · Tier 2 ≤ R250,000"
-Kenya,KES,KSh,en-KE,"Data Protection Act 2019, PPADA 2015","Tier 1 ≤ KSh 250,000 · Tier 2 ≤ KSh 1,500,000"
-Canada,CAD,CA$,en-CA,"PIPEDA, Accessible Canada Act (ACA), Financial Administration Act","Tier 1 ≤ CA$5,000 · Tier 2 ≤ CA$25,000"
-Singapore,SGD,S$,en-SG,"PDPA 2012, Government Instruction Manuals (IM)","Tier 1 ≤ S$5,000 · Tier 2 ≤ S$30,000"

@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: "Playfair Display", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --paper-bg: #FBF9F5;
+    --paper-elevated: #FFFFFF;
+    --limestone-surface: #F3EFE8;
+    --ink-primary: #1C1917;
+    --ink-secondary: #57534E;
+    --hairline: #E7E2D8;
+    --lapis-navy: #0F2942;
+    --terracotta: #9A3412;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--paper-bg);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  code, pre, .font-mono-code {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.drop-cap::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.1rem;
+  font-weight: 600;
+  float: left;
+  line-height: 0.85;
+  margin-right: 0.65rem;
+  margin-top: 0.25rem;
+  color: #0F2942;
+}
